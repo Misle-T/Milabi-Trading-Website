@@ -14,13 +14,14 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
+<link rel="alternate" hreflang="en" href="https://milabitrading.com/contact.html">
+<link rel="alternate" hreflang="am" href="https://milabitrading.com/am/contact.html">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
     <a class="logo" href="index.html"><img src="images/logo.png" alt="Milabi Trading PLC" width="90" height="60"></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" class="nav" aria-label="Main">
       <a href="machines.html">Machines</a>
       <a href="how-hiring-works.html">How hiring works</a>
@@ -29,7 +30,11 @@
       <a href="contact.html" aria-current="page">Contact</a>
       <a class="btn gold nav-cta" href="contact.html">Get a quote</a>
     </nav>
-    <a class="btn gold header-cta" href="contact.html">Get a quote</a>
+    <div class="header-tools">
+      <a class="lang-switch" href="am/contact.html" lang="am" hreflang="am">አማርኛ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <a class="btn gold header-cta" href="contact.html">Get a quote</a>
+    </div>
   </div>
 </header>
 
@@ -61,12 +66,12 @@
         <label for="q-company">Company<input id="q-company" name="company" autocomplete="organization"></label>
         <label for="q-phone">Phone<input id="q-phone" name="phone" type="tel" required autocomplete="tel" placeholder="0911 234 567"></label>
         <label for="q-email">Email<input id="q-email" name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
-        <label for="q-machine">Machine<select id="q-machine" name="machine"><option>Excavator</option><option>Wheel loader</option><option>Dump truck</option><option>Grader</option><option>Roller</option><option>Pickup</option><option>More than one machine</option><option>Not sure yet</option></select></label>
+        <label for="q-machine">Machine<select id="q-machine" name="machine"><option value="Excavator">Excavator</option><option value="Wheel loader">Wheel loader</option><option value="Dump truck">Dump truck</option><option value="Grader">Grader</option><option value="Roller">Roller</option><option value="Pickup">Pickup</option><option value="More than one machine">More than one machine</option><option value="Not sure yet">Not sure yet</option></select></label>
         <label for="q-qty">How many<input id="q-qty" name="quantity" type="number" min="1" value="1"></label>
         <label for="q-site">Site location<input id="q-site" name="site" placeholder="Town or region"></label>
         <label for="q-start">Start date<input id="q-start" name="start_date" type="date"></label>
         <label for="q-dur">How long<input id="q-dur" name="duration" placeholder="3 weeks"></label>
-        <label for="q-bill">Billing<select id="q-bill" name="billing"><option>Not sure yet</option><option>Per hour</option><option>Per day</option><option>Per trip</option></select></label>
+        <label for="q-bill">Billing<select id="q-bill" name="billing"><option value="Not sure yet">Not sure yet</option><option value="Per hour">Per hour</option><option value="Per day">Per day</option><option value="Per trip">Per trip</option></select></label>
       </div>
       <label for="q-notes">About the job<textarea id="q-notes" name="details" placeholder="Type of work, working hours, site access. For pickups, say if you need a driver."></textarea></label>
       <div class="btns" style="align-items: center"><button class="btn gold" type="submit">Send quote request</button><span class="muted" style="font-size: 13px">We reply within one working day.</span></div>

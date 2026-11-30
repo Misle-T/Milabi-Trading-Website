@@ -9,6 +9,22 @@
      Until an endpoint is set, forms show a preview message instead of sending. */
   var FORM_ENDPOINT = '';
 
+  /* Messages in the page's language (English, or Amharic on the am/ pages) */
+  var AM = document.documentElement.lang === 'am';
+  var MSG = AM ? {
+    notConnected: 'ቅጹ ገና አልተገናኘም። እባክዎ በ+251 911 101 007 ይደውሉ ወይም ወደ info@milabitrading.com ኢሜይል ይላኩ።',
+    sending: 'በመላክ ላይ…',
+    thanks: 'እናመሰግናለን። በአንድ የሥራ ቀን ውስጥ እናገኝዎታለን።',
+    failed: 'ይቅርታ፣ አልተላከም። እባክዎ እንደገና ይሞክሩ ወይም በ+251 911 101 007 ይደውሉ።',
+    menu: 'ማውጫ', close: 'ዝጋ'
+  } : {
+    notConnected: 'This form is not connected yet. Please call +251 911 101 007 or email info@milabitrading.com.',
+    sending: 'Sending…',
+    thanks: 'Thank you. We will get back to you within one working day.',
+    failed: 'Sorry, that did not send. Please try again, or call +251 911 101 007.',
+    menu: 'Menu', close: 'Close'
+  };
+
   /* Mobile menu */
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('nav');
@@ -16,13 +32,13 @@
     toggle.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.textContent = open ? 'Close' : 'Menu';
+      toggle.textContent = open ? MSG.close : MSG.menu;
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && nav.classList.contains('open')) {
         nav.classList.remove('open');
         toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = 'Menu';
+        toggle.textContent = MSG.menu;
         toggle.focus();
       }
     });
@@ -90,21 +106,21 @@
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }
       if (!FORM_ENDPOINT) {
-        say('This form is not connected yet. Please call +251 911 101 007 or email info@milabitrading.com.', false);
+        say(MSG.notConnected, false);
         return;
       }
       var btn = form.querySelector('[type="submit"]');
-      if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'Sending…'; }
+      if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = MSG.sending; }
       var fd = new FormData(form);
       fd.append('_subject', form.getAttribute('data-form') + ' — milabitrading.com');
       fetch(FORM_ENDPOINT, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
         .then(function (r) {
           if (!r.ok) throw new Error('bad status');
           form.reset();
-          say(form.getAttribute('data-ok') || 'Thank you. We will get back to you within one working day.', true);
+          say(form.getAttribute('data-ok') || MSG.thanks, true);
         })
         .catch(function () {
-          say('Sorry, that did not send. Please try again, or call +251 911 101 007.', false);
+          say(MSG.failed, false);
         })
         .then(function () {
           if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label; }

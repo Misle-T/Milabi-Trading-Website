@@ -28,11 +28,23 @@ Content comes from the client's questionnaire (November 2026). Still to do:
 3. **Photos:** the green machine illustrations (`<div class="art">`) stand in for photos. Replace one with
    `<img src="images/excavator-side.jpg" alt="Milabi excavator on site" style="aspect-ratio: 4/3; object-fit: cover; width: 100%">`.
    Resize photos to about 1600 px wide, JPG, around 200–300 KB each.
-4. **Amharic:** the client wants English and Amharic. Only the company name is in Amharic so far.
+4. **Amharic check:** have a native speaker read the Amharic pages in `am/` before launch, and fix any wording in `tools/am.py`.
 5. **Logo:** `images/logo.png` was taken from the brand PDF and is low resolution. Replace it with the original file at the same name.
 6. **Domain:** `sitemap.xml` and `robots.txt` assume `milabitrading.com`.
 
 Machine sizes are typical for each class, as the client asked for general information rather than exact models.
+
+## English and Amharic
+
+Every page exists twice: English at the top level, Amharic in `am/` (for example `am/machines.html`). The **አማርኛ / English** link in the header jumps to the same page in the other language.
+
+The pages are generated, so don't edit the `.html` files by hand. Instead:
+
+1. Change English text, machines or contact details in `tools/build.py`.
+2. Change Amharic text in `tools/am.py`. Each line maps the exact English text to its Amharic.
+3. Run `python3 tools/build.py .` from the repository folder. It rewrites all English and Amharic pages and the sitemap, and lists any English text that has no Amharic yet.
+
+`tools/` is kept off the live site by `.vercelignore`. Form messages for both languages are at the top of `js/main.js`.
 
 ## Preview locally
 

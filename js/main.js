@@ -90,7 +90,7 @@
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }
       if (!FORM_ENDPOINT) {
-        say('Preview only: this form is not connected yet. Please call or message us instead.', false);
+        say('This form is not connected yet. Please call +251 911 101 007 or email info@milabitrading.com.', false);
         return;
       }
       var btn = form.querySelector('[type="submit"]');
@@ -104,7 +104,7 @@
           say(form.getAttribute('data-ok') || 'Thank you. We will get back to you within one working day.', true);
         })
         .catch(function () {
-          say('Sorry, that did not send. Please try again, or call or message us directly.', false);
+          say('Sorry, that did not send. Please try again, or call +251 911 101 007.', false);
         })
         .then(function () {
           if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label; }

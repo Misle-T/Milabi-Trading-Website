@@ -296,3 +296,13 @@ table.kv td:last-child { text-align: right; font-family: var(--mono); font-size:
 .foot-base { border-top: 1px solid #1E5C3E; padding-top: 18px; padding-bottom: 18px; font-size: 13px; }
 @media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
+
+/* Machine illustration panel (stands in for photos) */
+.art { background: var(--green); color: var(--white); aspect-ratio: 4 / 3; display: grid; place-items: center; padding: 10%; border-bottom: 8px solid var(--gold); }
+.art svg { width: 100%; height: auto; }
+
+/* Illustration window colour follows the panel behind it */
+.win { fill: var(--win, #FFFFFF); }
+.art { --win: var(--green); }
+.machine-art { --win: var(--soft); }
+.pull { margin-top: 48px; max-width: 760px; font-family: var(--display); font-stretch: 80%; font-size: clamp(22px, 2.6vw, 30px); font-weight: 700; line-height: 1.25; color: var(--gold); }

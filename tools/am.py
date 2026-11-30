@@ -43,9 +43,7 @@ AM = {
 "10+ years": "10+ ዓመት",
 "Operator experience": "የኦፕሬተሮች ልምድ",
 "Grade 1": "ደረጃ 1",
-"Grade 5": "ደረጃ 5",
 "Rental licence": "የኪራይ ፈቃድ",
-"Construction licence": "የኮንስትራክሽን ፈቃድ",
 "2008 E.C.": "2008 ዓ.ም.",
 "Founded": "የተመሠረተበት",
 "Our machines": "ማሽኖቻችን",
@@ -80,7 +78,6 @@ AM = {
 "Building the future": "ነገን መገንባት",
 "Zero tolerance for downtime: a machine that breaks down is repaired immediately or replaced.": "ለሥራ መቆም ትዕግሥት የለንም፤ የተበላሸ ማሽን ወዲያውኑ ይጠገናል ወይም ይቀየራል።",
 "“We understand our clients pay us when their clients pay them. So we work together to deliver.”": "“ደንበኞቻችን የሚከፍሉን የእነሱ ደንበኞች ሲከፍሏቸው መሆኑን እንረዳለን። ስለዚህ ሥራውን ለማድረስ አብረን እንሠራለን።”",
-"Coming after April 2027": "ከሚያዝያ 2019 ዓ.ም. በኋላ ይጀመራል",
 "Milabi Trading": "ሚልአቢ ትሬዲንግ",
 "Machinery and spare-parts sales are coming to Milabi. Rental customers hear first.": "የማሽነሪ እና የመለዋወጫ ሽያጭ ወደ ሚልአቢ እየመጣ ነው። የኪራይ ደንበኞቻችን ቀድመው ይሰማሉ።",
 "Find out more": "ተጨማሪ ይወቁ",
@@ -314,16 +311,15 @@ AM = {
 "Where can you send machines?": "ማሽኖችን ወዴት መላክ ትችላላችሁ?",
 "Anywhere in Ethiopia.": "በኢትዮጵያ ውስጥ የትም ቦታ።",
 "What licences do you hold?": "ምን ዓይነት ፈቃዶች አሏችሁ?",
-"Milabi holds a Grade 1 rental licence and a Grade 5 construction licence.": "ሚልአቢ የደረጃ 1 የኪራይ ፈቃድ እና የደረጃ 5 የኮንስትራክሽን ፈቃድ አለው።",
+"Milabi holds a Grade 1 construction machinery rental licence.": "ሚልአቢ የደረጃ 1 የኮንስትራክሽን ማሽነሪ ኪራይ ፈቃድ አለው።",
 "Ready to book?": "ለመከራየት ዝግጁ ነዎት?",
 "Call +251 997 292 929 or send the machine, site and dates through the quote form.": "በ+251 997 292 929 ይደውሉ፣ ወይም ማሽኑን፣ ሳይቱን እና ቀኖቹን በዋጋ መጠየቂያ ቅጹ ይላኩ።",
 
 # --- about
 "About Milabi Trading PLC · Construction machinery rental": "ስለ ሚልአቢ ትሬዲንግ · የኮንስትራክሽን ማሽነሪ ኪራይ",
-"Milabi Trading PLC rents construction machinery with expert operators all over Ethiopia. Grade 1 rental licence and Grade 5 construction licence.": "ሚልአቢ ትሬዲንግ በመላው ኢትዮጵያ የኮንስትራክሽን ማሽነሪዎችን ልምድ ካላቸው ኦፕሬተሮች ጋር ያከራያል። የደረጃ 1 የኪራይ ፈቃድ እና የደረጃ 5 የኮንስትራክሽን ፈቃድ።",
+"Milabi Trading PLC rents construction machinery with expert operators all over Ethiopia. Grade 1 rental licence.": "ሚልአቢ ትሬዲንግ በመላው ኢትዮጵያ የኮንስትራክሽን ማሽነሪዎችን ልምድ ካላቸው ኦፕሬተሮች ጋር ያከራያል። የደረጃ 1 የኪራይ ፈቃድ።",
 "/ About": "/ ስለ እኛ",
 "About Milabi": "ስለ ሚልአቢ",
-"Milabi Trading PLC rents construction machinery with expert operators to contractors all over Ethiopia. From 2027 we will also trade in machinery and spare parts.": "ሚልአቢ ትሬዲንግ በመላው ኢትዮጵያ ለሚገኙ ተቋራጮች የኮንስትራክሽን ማሽነሪዎችን ልምድ ካላቸው ኦፕሬተሮች ጋር ያከራያል። ከ2019 ዓ.ም. ጀምሮ የማሽነሪ እና የመለዋወጫ ንግድም እንጀምራለን።",
 "Our story": "ታሪካችን",
 "Construction is the backbone of infrastructure development. Milabi Trading PLC was founded in 2008 E.C. to give the people building Ethiopia's roads, water systems and buildings the machines and operators they need.": "ኮንስትራክሽን የመሠረተ ልማት ዕድገት የጀርባ አጥንት ነው። ሚልአቢ ትሬዲንግ በ2008 ዓ.ም. የተመሠረተው የኢትዮጵያን መንገዶች፣ የውሃ ሥርዓቶች እና ሕንፃዎች ለሚገነቡ ሰዎች የሚያስፈልጓቸውን ማሽኖች እና ኦፕሬተሮች ለማቅረብ ነው።",
 "Our customers include private and state-owned construction companies, road authorities, water and irrigation contractors and private individuals, on projects all over Ethiopia.": "ደንበኞቻችን የግል እና የመንግሥት የኮንስትራክሽን ኩባንያዎች፣ የመንገድ ባለሥልጣናት፣ የውሃ እና የመስኖ ተቋራጮች እንዲሁም ግለሰቦች ሲሆኑ፣ ፕሮጀክቶቻቸው በመላው ኢትዮጵያ ይገኛሉ።",
@@ -338,15 +334,10 @@ AM = {
 "Copies are available to customers on request.": "ደንበኞች ሲጠይቁ ቅጂዎቹ ይሰጣሉ።",
 "Rental licence · Grade 1": "የኪራይ ፈቃድ · ደረጃ 1",
 "Construction machinery rental": "የኮንስትራክሽን ማሽነሪ ኪራይ",
-"Construction licence · Grade 5": "የኮንስትራክሽን ፈቃድ · ደረጃ 5",
-"Construction contractor": "የኮንስትራክሽን ተቋራጭ",
 "Work with Milabi": "ከሚልአቢ ጋር ይሥሩ",
 "Tell us about your project and we will match the machines and operators to the job.": "ስለ ፕሮጀክትዎ ይንገሩን፤ ለሥራው የሚስማሙ ማሽኖችን እና ኦፕሬተሮችን እናቀርባለን።",
 
 # --- trading
-"Milabi Trading · Machinery and spare parts from 2027": "ሚልአቢ ትሬዲንግ · ማሽነሪ እና መለዋወጫ ከ2019 ዓ.ም. ጀምሮ",
-"Milabi Trading PLC is opening a construction machinery and spare-parts trading division after April 2027. Sign up to hear first.": "ሚልአቢ ትሬዲንግ ከሚያዝያ 2019 ዓ.ም. በኋላ የኮንስትራክሽን ማሽነሪ እና የመለዋወጫ ንግድ ክፍል ይከፍታል። ቀድመው ለመስማት ይመዝገቡ።",
-"/ Trading · Opening after April 2027": "/ ንግድ · ከሚያዝያ 2019 ዓ.ም. በኋላ ይከፈታል",
 "Alongside rental, Milabi is opening a trading division for construction machinery and spare parts. Rental customers will hear first.": "ሚልአቢ ከኪራዩ ጎን ለጎን የኮንስትራክሽን ማሽነሪ እና የመለዋወጫ ንግድ ክፍል እየከፈተ ነው። የኪራይ ደንበኞቻችን ቀድመው ይሰማሉ።",
 "What we will offer": "የምናቀርበው",
 "Sales": "ሽያጭ",
@@ -405,6 +396,25 @@ AM = {
 "Pick \"Not sure yet\" and describe the job. We will suggest the right machines.": "«ገና አልወሰንኩም» የሚለውን መርጠው ሥራውን ይግለጹ። ትክክለኛዎቹን ማሽኖች እንጠቁማለን።",
 "Operators, billing, insurance and breakdowns are explained on": "ስለ ኦፕሬተሮች፣ ክፍያ፣ ኢንሹራንስ እና ብልሽት ዝርዝሩን እዚህ ያገኛሉ፦",
 ".": "",
+# --- design update: groups, section intros, theme, slideshow
+"Earthmoving": "የአፈር ሥራ",
+"Road building": "የመንገድ ግንባታ",
+"Transport": "ትራንስፖርት",
+"Group": "ምድብ",
+"Six machines in three groups: earthmoving, road building and transport. Every one comes with an expert operator.": "በሦስት ምድቦች ስድስት ማሽኖች፦ የአፈር ሥራ፣ የመንገድ ግንባታ እና ትራንስፖርት። እያንዳንዱ ልምድ ካለው ኦፕሬተር ጋር ይመጣል።",
+"What our customers on road, building, water and irrigation projects count on.": "በመንገድ፣ በሕንፃ፣ በውሃ እና በመስኖ ፕሮጀክቶች ላይ ያሉ ደንበኞቻችን የሚተማመኑበት።",
+"Typical sizes for each class of machine. Ask us for the exact machine available for your job.": "ለእያንዳንዱ የማሽን ዓይነት የተለመዱ መጠኖች። ለሥራዎ የሚገኘውን ትክክለኛ ማሽን ይጠይቁን።",
+"From your first call to the machine working on your site.": "ከመጀመሪያ ጥሪዎ ጀምሮ ማሽኑ ሳይትዎ ላይ እስኪሠራ ድረስ።",
+"Machines always come with an operator. Pickups can come with or without a driver.": "ማሽኖች ሁልጊዜ ከኦፕሬተር ጋር ይመጣሉ። ፒክአፕ ከሾፌር ጋር ወይም ያለ ሾፌር ይከራያል።",
+"The standards every Milabi operator and machine works to.": "እያንዳንዱ የሚልአቢ ኦፕሬተር እና ማሽን የሚሠራበት ደረጃ።",
+"Short answers to what customers ask us most often.": "ደንበኞች በብዛት ለሚጠይቁን ጥያቄዎች አጭር መልሶች።",
+"Three things our customers tell us they value most.": "ደንበኞቻችን በጣም ያደንቁታል የሚሉን ሦስት ነገሮች።",
+"Machinery and parts from a company that runs and services them every day.": "ማሽኖችን በየቀኑ ከሚያሠራ እና ሰርቪስ ከሚያደርግ ድርጅት የሚቀርቡ ማሽነሪዎች እና መለዋወጫዎች።",
+"Milabi machines at work": "የሚልአቢ ማሽኖች በሥራ ላይ",
+"Pause slideshow": "ስላይዱን አቁም",
+"Right machines.": "ትክክለኛ ማሽኖች።",
+"Expert operators.": "ልምድ ያላቸው ኦፕሬተሮች።",
+"Photo 1": "ፎቶ 1", "Photo 2": "ፎቶ 2", "Photo 3": "ፎቶ 3", "Photo 4": "ፎቶ 4", "Photo 5": "ፎቶ 5", "Photo 6": "ፎቶ 6",
 }
 
 # Text used by js/main.js and the language switch
@@ -412,3 +422,10 @@ UI = {
     'switch_to_am': 'አማርኛ',
     'switch_to_en': 'English',
 }
+
+AM.update({
+"Milabi Trading PLC rents construction machinery with expert operators to contractors all over Ethiopia. Soon we will also trade in machinery and spare parts.": "ሚልአቢ ትሬዲንግ በመላው ኢትዮጵያ ለሚገኙ ተቋራጮች የኮንስትራክሽን ማሽነሪዎችን ልምድ ካላቸው ኦፕሬተሮች ጋር ያከራያል። በቅርቡ የማሽነሪ እና የመለዋወጫ ንግድም እንጀምራለን።",
+"Milabi Trading · Machinery and spare parts": "ሚልአቢ ትሬዲንግ · ማሽነሪ እና መለዋወጫ",
+"Milabi Trading PLC is opening a construction machinery and spare-parts trading division. Sign up to hear first.": "ሚልአቢ ትሬዲንግ የኮንስትራክሽን ማሽነሪ እና የመለዋወጫ ንግድ ክፍል ይከፍታል። ቀድመው ለመስማት ይመዝገቡ።",
+"/ Trading": "/ ንግድ",
+})

@@ -25,6 +25,32 @@
     menu: 'Menu', close: 'Close'
   };
 
+  /* Header shadow once the page scrolls */
+  var hdrEl = document.querySelector('.site-header');
+  if (hdrEl) {
+    var onScroll = function () { hdrEl.classList.toggle('is-scrolled', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* Reveal on scroll: cards, steps and section heads rise in as they come into view */
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) {
+    var targets = document.querySelectorAll('.sec-head, .hair, .card, .pill-card, .machine, .steps li, .tile, .values > div, .cta-box, .related, .method, .licence, .faq, .table-box, .facts > div, .lists > div, .rate-box, .quote-form, .info-box, .pull');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    targets.forEach(function (el) {
+      if (el.parentElement && el.parentElement.classList.contains('hair')) return;   /* the grid rises as one */
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.92) return;            /* already on screen: no animation */
+      var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      el.style.setProperty('--d', Math.min(sibs, 5) * 0.08 + 's');
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
+
   /* Mobile menu */
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('nav');

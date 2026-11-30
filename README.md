@@ -29,8 +29,8 @@ Content comes from the client's questionnaire (November 2026). Still to do:
    `<img src="images/excavator-side.jpg" alt="Milabi excavator on site" style="aspect-ratio: 4/3; object-fit: cover; width: 100%">`.
    Resize photos to about 1600 px wide, JPG, around 200–300 KB each.
 4. **Amharic check:** have a native speaker read the Amharic pages in `am/` before launch, and fix any wording in `tools/am.py`.
-5. **Logo:** `images/logo.png` was taken from the brand PDF and is low resolution. Replace it with the original file at the same name.
-6. **Domain:** `sitemap.xml` and `robots.txt` assume `milabitrading.com`.
+5. **Logo:** `images/logo.png` was taken from the brand PDF and is low resolution. Replace it with the original file (a large PNG) at the same name, then run `python3 tools/make_images.py` to remake the header logo, browser icons and link-preview image (needs Pillow).
+6. **Domain:** canonical tags, link previews, `sitemap.xml` and `robots.txt` use `milabitrading.com` (`SITE` at the top of `tools/build.py`). Link previews on WhatsApp and Telegram only show the image once that domain is live.
 
 Machine sizes are typical for each class, as the client asked for general information rather than exact models.
 

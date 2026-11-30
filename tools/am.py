@@ -23,7 +23,7 @@ AM = {
 "Graders": "ግሬደሮች",
 "Rollers": "ሮለሮች",
 "Pickups": "ፒክአፕ መኪናዎች",
-"Company": "ድርጅቱ",
+"Company": "ድርጅት",
 "Etete Grand Apartment, 4th floor, M403, Bole, Atlas, Addis Ababa, Ethiopia": "እቴቴ ግራንድ አፓርትመንት፣ 4ኛ ፎቅ፣ M403፣ ቦሌ፣ አትላስ፣ አዲስ አበባ፣ ኢትዮጵያ",
 "Monday–Friday: 8:30–17:00": "ከሰኞ–ዓርብ፦ ከጠዋቱ 2:30 – ከቀኑ 11:00",
 "Saturday: 8:30–12:30": "ቅዳሜ፦ ከጠዋቱ 2:30 – ከቀኑ 6:30",
@@ -262,6 +262,8 @@ AM = {
 "Site supervision on long projects": "በረጅም ፕሮጀክቶች ላይ የሳይት ክትትል",
 "Rough and unpaved roads": "አስቸጋሪ እና ያልተነጠፉ መንገዶች",
 
+"Hire a pickup truck from Milabi Trading PLC, with or without a driver, for moving site staff, tools and small loads.": "ፒክአፕ መኪና ከሚልአቢ ትሬዲንግ ከሾፌር ጋር ወይም ያለ ሾፌር ይከራዩ፤ የሳይት ሠራተኞችን፣ መሣሪያዎችን እና አነስተኛ ጭነቶችን ለማንቀሳቀስ።",
+
 # --- how hiring works
 "How hiring works · Milabi Trading PLC": "ኪራይ እንዴት እንደሚሠራ · ሚልአቢ ትሬዲንግ",
 "How to hire construction machinery with an operator from Milabi Trading PLC: request, contract, delivery and work, all over Ethiopia.": "ከሚልአቢ ትሬዲንግ የኮንስትራክሽን ማሽነሪ ከኦፕሬተር ጋር እንዴት እንደሚከራዩ፦ ጥያቄ፣ ውል፣ ማድረስ እና ሥራ፣ በመላው ኢትዮጵያ።",
@@ -383,6 +385,7 @@ AM = {
 "Site location": "የሳይቱ ቦታ",
 "Town or region": "ከተማ ወይም ክልል",
 "Start date": "የሚጀምርበት ቀን",
+"e.g. 24 December or ታኅሣሥ 15": "ለምሳሌ ታኅሣሥ 15 ወይም 24 December",
 "How long": "ለምን ያህል ጊዜ",
 "3 weeks": "3 ሳምንት",
 "Per hour": "በሰዓት",

@@ -5,6 +5,8 @@ import sys, os, json
 os.chdir(sys.argv[1])
 
 # ------------------------------------------------------------------ company facts
+# The live address. Canonical tags, link previews and the sitemap use it.
+SITE = 'https://milabitrading.com'
 TAGLINE = 'Right machines. Expert operators. Building the future.'
 AMHARIC = 'ሚልአቢ ትሬዲንግ ኃ.የተ.የግ.ማ'
 EMAIL = 'info@milabitrading.com'
@@ -83,17 +85,26 @@ def head(title, desc, extra='', fname=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="canonical" href="{SITE}/{fname}">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#0B5D36">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Milabi Trading PLC">
+<meta property="og:url" content="{SITE}/{fname}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="images/logo.png">
+<meta property="og:image" content="{SITE}/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js" defer></script>
-<link rel="alternate" hreflang="en" href="https://milabitrading.com/{fname}">
-<link rel="alternate" hreflang="am" href="https://milabitrading.com/am/{fname}">{extra}
+<link rel="alternate" hreflang="en" href="{SITE}/{fname}">
+<link rel="alternate" hreflang="am" href="{SITE}/am/{fname}">{extra}
 </head>'''
 
 def header(active, active_file):
@@ -103,7 +114,7 @@ def header(active, active_file):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="logo" href="index.html"><img src="images/logo.png" alt="Milabi Trading PLC" width="90" height="60"></a>
+    <a class="logo" href="index.html"><img src="images/logo-header.png" alt="Milabi Trading PLC" width="95" height="60"></a>
     <nav id="nav" class="nav" aria-label="Main">
 {links}
       <a class="btn gold nav-cta" href="contact.html">Get a quote</a>
@@ -169,7 +180,7 @@ cards = '\n'.join(f'''      <article class="card">
 
 LD = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Milabi Trading PLC", "alternateName": AMHARIC,
       "description": "Construction machinery rental with operators: excavators, loaders, dump trucks, graders, rollers and pickups, all over Ethiopia.",
-      "telephone": PHONES[0][1], "email": EMAIL, "url": "https://milabitrading.com/", "logo": "https://milabitrading.com/images/logo.png",
+      "telephone": PHONES[0][1], "email": EMAIL, "url": SITE + "/", "logo": SITE + "/images/logo.png",
       "address": {"@type": "PostalAddress", "streetAddress": f"{ADDRESS_1}, Bole, Atlas", "addressLocality": "Addis Ababa", "addressCountry": "ET"},
       "areaServed": "Ethiopia", "openingHours": ["Mo-Fr 08:30-17:00", "Sa 08:30-12:30"]}
 
@@ -305,7 +316,7 @@ for m in M:
                 ['Expert operator with 10+ years of experience', 'Insured machine', 'Immediate repair or a replacement machine', 'Long hours, including night work', 'Terms set in your contract'])
     rel = ''.join(f'<a class="related" href="{BY[r]["page"]}">{svg(r)}<span><b>{BY[r]["name"]}</b><span class="muted">{REL_TXT[r]}</span></span></a>' for r in RELATED[m['k']])
     page(m['page'], f'{m["one"]} hire with operator · Milabi Trading PLC' if not pck else 'Pickup hire · Milabi Trading PLC',
-     f'Hire a {m["cls"].lower()} from Milabi Trading PLC. {m["intro"]}',
+     ('Hire a pickup truck from Milabi Trading PLC, with or without a driver, for moving site staff, tools and small loads.' if pck else f'Hire a {m["cls"].lower()} from Milabi Trading PLC. {m["intro"]}'),
      f'''<section class="section tight" style="padding-top: 32px">
   <div class="wrap">
     <div class="crumbs-dark"><a href="index.html">Home</a> / <a href="machines.html">Machines</a> / {m["one"]}</div>
@@ -486,7 +497,7 @@ page('contact.html', 'Get a quote · Milabi Trading PLC',
         <label for="q-machine">Machine<select id="q-machine" name="machine">{opts}</select></label>
         <label for="q-qty">How many<input id="q-qty" name="quantity" type="number" min="1" value="1"></label>
         <label for="q-site">Site location<input id="q-site" name="site" placeholder="Town or region"></label>
-        <label for="q-start">Start date<input id="q-start" name="start_date" type="date"></label>
+        <label for="q-start">Start date<input id="q-start" name="start_date" placeholder="e.g. 24 December or ታኅሣሥ 15"></label>
         <label for="q-dur">How long<input id="q-dur" name="duration" placeholder="3 weeks"></label>
         <label for="q-bill">Billing<select id="q-bill" name="billing"><option value="Not sure yet">Not sure yet</option><option value="Per hour">Per hour</option><option value="Per day">Per day</option><option value="Per trip">Per trip</option></select></label>
       </div>
@@ -518,7 +529,7 @@ page('contact.html', 'Get a quote · Milabi Trading PLC',
 # ------------------------------------------------------------------ sitemap
 urls = ['', 'machines.html'] + [m['page'] for m in M] + ['how-hiring-works.html', 'about.html', 'trading.html', 'contact.html']
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'  <url><loc>https://milabitrading.com/{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    ''.join(f'  <url><loc>{SITE}/{u}</loc></url>\n' for u in urls) + '</urlset>\n')
 
 # ------------------------------------------------------------------ css additions
 css = open('css/style.css', encoding='utf-8').read()
@@ -571,6 +582,7 @@ def to_am(src):
         out.append(part)
     s = ''.join(out)
     s = s.replace('<html lang="en">', '<html lang="am">')
+    s = re.sub(r'(<link rel="canonical" href="|<meta property="og:url" content=")' + re.escape(SITE) + '/', r'\1' + SITE + '/am/', s)
     s = re.sub(r'\b(href|src|content)="((?:css|js|images)/[^"]*)"', r'\1="../\2"', s)
     s = s.replace('<link rel="stylesheet" href="../css/style.css">', AM_FONT + '\n<link rel="stylesheet" href="../css/style.css">')
     s = re.sub(r'<a class="lang-switch" href="am/([^"]*)" lang="am" hreflang="am">[^<]*</a>',
@@ -579,7 +591,7 @@ def to_am(src):
 
 os.makedirs('am', exist_ok=True)
 for f in sorted(os.listdir('.')):
-    if f.endswith('.html'):
+    if f.endswith('.html') and f != '404.html':
         open(os.path.join('am', f), 'w', encoding='utf-8').write(to_am(open(f, encoding='utf-8').read()))
 if missing:
     print('MISSING AMHARIC for', len(missing), 'strings:')
@@ -589,4 +601,25 @@ else:
 
 # sitemap with both languages
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'  <url><loc>https://milabitrading.com/{p}{u}</loc></url>\n' for p in ('', 'am/') for u in urls) + '</urlset>\n')
+    ''.join(f'  <url><loc>{SITE}/{p}{u}</loc></url>\n' for p in ('', 'am/') for u in urls) + '</urlset>\n')
+
+# ------------------------------------------------------------------ 404 page (English and Amharic on one page)
+page('404.html', 'Page not found · Milabi Trading PLC', 'This page does not exist on the Milabi Trading PLC website.', f'''<section class="page-head bg-green">
+  <div class="wrap">
+    <div class="crumbs">404</div>
+    <h1>Page not found</h1>
+    <p class="lead">The page you are looking for does not exist or has moved.</p>
+    <p class="lead" lang="am" style="font-family: 'Noto Sans Ethiopic', 'Nyala', sans-serif">የሚፈልጉት ገጽ የለም ወይም ተዛውሯል።</p>
+    <div class="btns" style="margin-top: 24px"><a class="btn gold" href="index.html">Home page</a><a class="btn ghost" href="machines.html">See the machines</a><a class="btn ghost" href="am/index.html" lang="am">ወደ መነሻ ገጽ</a></div>
+  </div>
+</section>
+<div class="stripe thin" aria-hidden="true"></div>
+{cta("Need a machine on site?", f"Call {PHONES[1][0]} or send a quote request.", ("contact.html", "Get a quote"), (f"tel:{PHONES[1][1]}", "Call us"))}''')
+nf = open('404.html', encoding='utf-8').read()
+nf = re.sub(r'\b(href|src)="(?!https?:|tel:|mailto:|#|/)([^"]+)"', r'\1="/\2"', nf)
+nf = re.sub(r'<link rel="(canonical|alternate)"[^>]*>\n', '', nf)
+nf = nf.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"')
+nf = nf.replace('<link rel="stylesheet" href="/css/style.css">', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400..700&display=swap">\n<link rel="stylesheet" href="/css/style.css">')
+nf = re.sub(r'\s*<a class="lang-switch"[^>]*>[^<]*</a>', '', nf)
+open('404.html', 'w', encoding='utf-8').write(nf)
+print('404 page written')

@@ -63,7 +63,7 @@ SVG = {
          f'<rect x="20" y="64" width="16" height="10"/>'
          f'<g class="mv load-arm" style="transform-origin:172px 84px"><line x1="172" y1="84" x2="218" y2="102" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>'
          f'<g class="mv load-bucket" style="transform-origin:218px 102px"><path class="mv load-load" d="M223 89 Q240 82 247 100 Q254 109 252 114 L225 114 Z" fill="{SOIL}" style="transform-origin:225px 114px"/><path d="M213 80 L232 79 L232 84 L223 87 L225 114 L252 114 L258 120 L215 120 Q211 100 213 80 Z" fill="{G}"/><circle class="win" cx="218" cy="102" r="3.5"/></g><circle class="win" cx="172" cy="84" r="3.5"/></g>'
-         f'{wheel(64, 118, 22, "none")}{wheel(160, 118, 22, "none")}</g>'
+         f'{wheel(64, 118, 22, "load")}{wheel(160, 118, 22, "load")}</g>'
          f'<g class="mv load-drop" fill="{SOIL}"><circle cx="236" cy="90" r="4.5"/><circle cx="243" cy="96" r="3.5"/><circle cx="232" cy="98" r="3.5"/><circle cx="240" cy="104" r="3"/><circle cx="246" cy="88" r="3"/></g></g>'),
  # Dump truck: the bed tips up at the back and the load slides out
  'dmp': (f'<g fill="currentColor">{wheel(58, 122, 20, "none")}{wheel(168, 122, 20, "none")}{wheel(212, 122, 20, "none")}'
